@@ -38,6 +38,13 @@ export const PROJECT_SITES: Project[] = [
     note: 'An offline-first PWA for system architects. Live preview, Mermaid diagrams, and direct disk access through the File System Access API. Its MCP server pairs it with Claude Code, so the CLI writes the markdown and archMD renders it.',
   },
   {
+    name: 'Raga Math',
+    href: 'https://www.ghanithan.com/ragamath/',
+    where: '/ragamath',
+    built: 'JavaScript, Magenta.js',
+    note: 'Carnatic ragas as maths, played in the browser. The 72 melakarta ragas fall out of a counting formula, rhythms come from Pingala’s Fibonacci-style ways of splitting a tala cycle, and melodies come from patterns like Fibonacci mod 14, the digits of π, or a korvai that lands exactly on beat one. Magenta.js’s MusicRNN can then continue the melody on your own machine, with its notes nudged back into the raga. There is also a page for mixing ragas, and one that draws each raga as a shape on a 12-note clock.',
+  },
+  {
     name: 'plnnr',
     href: 'https://www.ghanithan.com/plnnr/',
     where: '/plnnr',

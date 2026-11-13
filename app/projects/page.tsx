@@ -4,7 +4,7 @@ import { PROJECT_SITES } from '@/lib/projects';
 export const metadata: Metadata = {
   title: 'Projects',
   description:
-    'Things I have built that are running somewhere: an interactive Rust course, a Markdown editor for architects, an offline planner, a password manager, and a few older ones.',
+    'Things I have built that are running somewhere: an interactive Rust course, a Markdown editor for architects, Carnatic ragas as maths, an offline planner, a password manager, and a few older ones.',
 };
 
 export default function Projects() {
