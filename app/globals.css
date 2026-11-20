@@ -148,3 +148,41 @@ body {
   height: 1px;
   background: var(--rule);
 }
+
+.btn-sm {
+  padding: 0.35rem 0.7rem;
+  font-size: 0.875rem;
+}
+
+.btn-lg {
+  padding: 0.8rem 1.15rem;
+  font-weight: 500;
+}
+
+/* Landing-page tool card. Flat, ruled, no shadow: same instrument-panel face
+   as the rest of the site. */
+.card {
+  padding: 1.1rem 1.1rem 1.2rem;
+  border: 1px solid var(--rule);
+  background: color-mix(in srgb, var(--ground) 60%, white 40%);
+}
+
+@media (prefers-color-scheme: dark) {
+  .card {
+    background: color-mix(in srgb, var(--ground) 88%, white 12%);
+  }
+}
+
+.card-icon {
+  display: inline-flex;
+  color: var(--signal);
+}
+
+.tag {
+  font-family: var(--font-plex-mono), ui-monospace, monospace;
+  font-size: 0.7rem;
+  padding: 0.1rem 0.4rem;
+  border: 1px solid color-mix(in srgb, var(--signal) 45%, transparent);
+  color: var(--signal);
+  white-space: nowrap;
+}

@@ -1,0 +1,68 @@
+import type { IconName } from '@/components/Icon';
+
+export type ToolLink = { label: string; href: string };
+
+export type Tool = {
+  name: string;
+  /** One line: what it does for the visitor. */
+  line: string;
+  icon: IconName;
+  /** The tool's own logo under public/, used in place of the icon when it has one. */
+  logo?: string;
+  /** Where "Try it" goes. Omit while the tool is not live yet. */
+  href?: string;
+  /** Shown in place of "Try it" when there is no href. */
+  pending?: string;
+  /** True when a model runs inside the tool itself, not just in building it. */
+  aiInside?: boolean;
+  /** Secondary links, such as a guide or roadmap. */
+  extra?: ToolLink[];
+};
+
+/**
+ * The tools on the landing page, in the order a visitor from Instagram should
+ * meet them. Add new ones here; the grid makes room on its own.
+ *
+ * The fuller list, with the history behind each one, is lib/projects.ts.
+ */
+export const TOOLS: Tool[] = [
+  {
+    name: 'Raga Math',
+    line: 'Carnatic ragas worked out as maths and played in your browser, with a music AI that continues the melody inside the raga.',
+    icon: 'wave',
+    href: '/ragamath/',
+    aiInside: true,
+    extra: [
+      { label: 'Guide', href: '/ragamath/guide' },
+      { label: 'Roadmap', href: '/ragamath/roadmap' },
+    ],
+  },
+  {
+    name: 'How AI works',
+    line: 'How AI works, shown with music: a small model guessing the next note, one step at a time.',
+    icon: 'spark',
+    pending: 'Coming soon',
+    aiInside: true,
+  },
+  {
+    name: 'Rust Tour',
+    line: 'Learn Rust by writing it: test-driven exercises with a real editor and terminal in the browser.',
+    icon: 'code',
+    logo: '/logos/rust-tour.png',
+    href: 'https://rust-tour.dev/',
+  },
+  {
+    name: 'archMD',
+    line: 'A Markdown editor for architecture docs, with live diagrams. It pairs with Claude Code over MCP.',
+    icon: 'doc',
+    logo: '/logos/archmd.svg',
+    href: 'https://www.archmd.dev/',
+  },
+  {
+    name: 'Lock In',
+    line: 'A habit tracker for one fixed four-month stretch. No account, works offline, and your plan never leaves your device.',
+    icon: 'grid',
+    logo: '/logos/lockin.svg',
+    href: 'https://lockin.ghanithan.com/',
+  },
+];

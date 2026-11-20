@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import { IBM_Plex_Sans, IBM_Plex_Mono } from 'next/font/google';
 import { hashedAsset } from '@/lib/asset';
 import Nav from '@/components/Nav';
+import { SOCIAL } from '@/lib/social';
 import './globals.css';
 
 const sans = IBM_Plex_Sans({
@@ -25,20 +26,25 @@ const OG_IMAGE = hashedAsset('og.png');
 export const metadata: Metadata = {
   metadataBase: new URL('https://www.ghanithan.com'),
   title: {
-    default: 'Ghanithan Subramani',
+    default: 'Ghanithan | Building Tools',
     template: '%s | Ghanithan Subramani',
   },
   description:
-    'Principal engineer at OpsMx. Architecture and security tooling today, diesel engine ECUs and circuit boards before that. Rust when the choice is mine.',
+    'I build useful tools, AI inside and out. Music, code, video and more, built fast with AI. Teaching creators to build with AI.',
   openGraph: {
     type: 'website',
     siteName: 'Ghanithan Subramani',
     url: 'https://www.ghanithan.com',
-    images: [{ url: OG_IMAGE, width: 1200, height: 630, alt: 'From the register level up.' }],
+    title: 'Ghanithan | Building Tools',
+    description:
+      'I build useful tools, AI inside and out. Try them, and learn how AI works along the way.',
+    images: [{ url: OG_IMAGE, width: 1200, height: 630, alt: 'I build useful tools, AI inside and out.' }],
   },
   /* summary_large_image, not summary: a text-only card is a grey box. */
   twitter: {
     card: 'summary_large_image',
+    title: 'Ghanithan | Building Tools',
+    description: 'I build useful tools, AI inside and out.',
     images: [OG_IMAGE],
   },
   alternates: {
@@ -59,6 +65,7 @@ const NAV = [
 ];
 
 const ELSEWHERE = [
+  ...SOCIAL.map(({ href, label }) => ({ href, label })),
   { href: 'https://github.com/ghanithan', label: 'GitHub' },
   { href: 'https://www.linkedin.com/in/ghanithan', label: 'LinkedIn' },
   { href: 'https://x.com/ghanithan', label: 'X' },
@@ -70,16 +77,24 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="en" className={`${sans.variable} ${mono.variable}`}>
       <body className="min-h-dvh flex flex-col">
         <header className="w-full max-w-3xl mx-auto px-5 pt-8 pb-4">
-          <div className="flex items-center gap-x-5">
+          <div className="flex items-center gap-x-3 sm:gap-x-5">
             {/* The wordmark. Sized above body copy so it does not read as a
                 fifth nav item, and well below the h1 so it does not compete. */}
             <a
               href="/"
-              className="text-[17px] font-semibold tracking-tight no-underline"
+              className="text-[17px] font-semibold tracking-tight no-underline whitespace-nowrap"
             >
               Ghanithan Subramani
             </a>
             <Nav items={NAV.slice(1)} />
+            {/* On every page. Ordered before the menu button on phones, after
+                the links on desktop. The form lives at the foot of /about/. */}
+            <a
+              href="/about/#contact"
+              className="btn btn-sm order-1 ml-auto sm:order-none sm:ml-0 whitespace-nowrap"
+            >
+              Get in touch
+            </a>
           </div>
         </header>
 

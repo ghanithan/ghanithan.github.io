@@ -24,7 +24,7 @@ CAREER = ROOT / "lib" / "career.ts"
 OUT_PNG = ROOT / "public" / "og.png"
 CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
 
-HEADLINE = "From the register<br />level up."
+HEADLINE = "I build useful tools,<br />AI inside and out."
 
 # Dark half of the site palette. A dark card carries further in Slack and
 # LinkedIn feeds, which are overwhelmingly light.

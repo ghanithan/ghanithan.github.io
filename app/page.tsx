@@ -1,132 +1,110 @@
-import SignalTrace from '@/components/SignalTrace';
-import { ROLES } from '@/lib/career';
+import Icon from '@/components/Icon';
+import { TOOLS } from '@/lib/tools';
+import { SOCIAL } from '@/lib/social';
 
-/* The arc in four stops: what I do now, the Rust years, the throughput
-   problem, and the boards. `bullet` picks the résumé line to lead with,
-   unless the role carries its own `impact` line. */
-const SELECTED = [
-  { id: 'opsmx', bullet: 0 },
-  { id: 'astra', bullet: 0 },
-  { id: 'quickplay', bullet: 1 },
-  { id: 'handson', bullet: 1 },
-];
-
-/* The two that are live and still moving. Everything else is on the résumé. */
-const BUILDING = [
-  {
-    name: 'Rust Tour',
-    href: 'https://rust-tour.dev/',
-    domain: 'rust-tour.dev',
-    note: 'An interactive Rust course that follows The Rust Programming Language: 40 exercises across 5 chapters so far, with around 200 planned. A Monaco editor, a real terminal, and a test suite behind every exercise, so what tells you whether it works is the compiler rather than a quiz.',
-  },
-  {
-    name: 'archMD',
-    href: 'https://www.archmd.dev/',
-    domain: 'archmd.dev',
-    note: 'An offline-first PWA for system architects. Live preview, Mermaid diagrams, and it reads and writes your disk directly through the File System Access API. Its MCP server pairs it with Claude Code, so the CLI writes the markdown and archMD renders it. Growing into a curation tool for architecture documentation.',
-  },
-];
+/* Most visitors arrive from Instagram on a phone, so the page leads with what
+   they can open, not with the background. The career story lives on /resume/. */
 
 export default function Home() {
-  const selected = SELECTED.map(({ id, bullet }) => ({
-    role: ROLES.find((r) => r.id === id)!,
-    bullet,
-  }));
-
   return (
     <>
-      <section className="pt-6 pb-10">
-        <h1 className="text-3xl sm:text-4xl font-semibold tracking-tight leading-tight max-w-2xl">
-          I started at the register level.
-        </h1>
-        <p className="mt-4 max-w-2xl text-lg leading-relaxed" style={{ color: 'var(--muted)' }}>
-          The first code I shipped controlled a water pump on a diesel truck engine.
-          Since then I have laid out circuit boards and pushed Go services past 60,000
-          transactions a second. These days I design systems and then build them, in
-          Rust when the choice is mine. The layer keeps changing. The question
-          doesn&rsquo;t: what is the machine actually doing?
+      {/* 1. What I do */}
+      <section className="pt-6 pb-12 sm:pt-10 sm:pb-16">
+        <p className="font-mono text-xs uppercase tracking-[0.14em]" style={{ color: 'var(--muted)' }}>
+          Building tools
         </p>
-      </section>
-
-      <section className="pb-12">
-        <SignalTrace />
-      </section>
-
-      <section className="pb-12">
-        <h2 className="text-sm font-medium mb-3">Now</h2>
-        <div className="prose text-[15px]">
-          <p>
-            I am a principal engineer at OpsMx, working on how software gets delivered and
-            secured. Lately that has meant the architecture underneath it: authentication
-            and authorisation, an audit service, and a context service that hands cloud
-            security posture to AI agents over MCP. Right now it is performance: why the
-            graph database restarts, how it should be sized, and what it takes to get a
-            query back in under a couple of seconds.
-          </p>
-          <p>
-            My first six years were embedded systems and automotive software, which is
-            where caring about footprint becomes a habit rather than a preference. Since
-            then I have worked across most of the stack: solution design, backend, DevOps,
-            testing, and enough UI to be useful in the conversation. I would rather inspire
-            a team to build something together than monitor them building it.
-          </p>
-          <p>
-            Most of my own time goes to Rust, and most of that goes to the two things
-            below. If you are building something interesting, I would like to hear about
-            it.
-          </p>
+        <h1 className="mt-3 text-[2.15rem] sm:text-5xl font-semibold tracking-tight leading-[1.08] max-w-2xl">
+          I build useful tools, AI&nbsp;inside and&nbsp;out.
+        </h1>
+        <p className="mt-5 max-w-xl text-[17px] sm:text-lg leading-relaxed" style={{ color: 'var(--muted)' }}>
+          Some tools have AI inside, like the music model in Raga Math. All of them are
+          built fast with AI. Music, code, video and more, wherever my curiosity goes.
+        </p>
+        <div className="mt-7">
+          <a href="#tools" className="btn btn-lg">
+            See the tools
+            <Icon name="arrow" size={18} className="self-center" />
+          </a>
         </div>
       </section>
 
-      <section className="pb-12">
-        <h2 className="text-sm font-medium mb-4">Building</h2>
-        <ul className="list-none p-0 m-0">
-          {BUILDING.map((p) => (
-            <li key={p.name} className="py-4 border-t" style={{ borderColor: 'var(--rule)' }}>
-              <div className="flex flex-wrap items-baseline gap-x-3">
-                <a href={p.href} className="font-medium">
-                  {p.name}
-                </a>
-                <span className="font-mono text-xs ml-auto" style={{ color: 'var(--muted)' }}>
-                  {p.domain}
+      {/* 2. The tools */}
+      <section id="tools" className="pb-14 scroll-mt-6">
+        <h2 className="text-sm font-medium mb-4">Tools</h2>
+        <ul className="list-none p-0 m-0 grid gap-3 sm:grid-cols-2">
+          {TOOLS.map((t) => (
+            <li key={t.name} className="card flex flex-col">
+              <div className="flex items-center gap-3">
+                <span className="card-icon">
+                  {t.logo ? (
+                    // eslint-disable-next-line @next/next/no-img-element -- static export, no optimiser
+                    <img src={t.logo} alt="" height={22} className="h-[22px] w-auto" />
+                  ) : (
+                    <Icon name={t.icon} />
+                  )}
                 </span>
+                <h3 className="font-medium text-[17px]">{t.name}</h3>
+                {t.aiInside && <span className="tag ml-auto">AI inside</span>}
               </div>
-              <p className="mt-2 text-[15px] leading-relaxed max-w-2xl">{p.note}</p>
-            </li>
-          ))}
-        </ul>
-      </section>
-
-      <section className="pb-12">
-        <h2 className="text-sm font-medium mb-4">Selected work</h2>
-        <ul className="list-none p-0 m-0">
-          {selected.map(({ role, bullet }) => (
-            <li key={role.id} className="py-4 border-t" style={{ borderColor: 'var(--rule)' }}>
-              <div className="flex flex-wrap items-baseline gap-x-3">
-                <span className="font-medium">{role.title}</span>
-                <span className="text-sm" style={{ color: 'var(--muted)' }}>
-                  {role.org}
-                </span>
-                <span className="font-mono text-xs ml-auto" style={{ color: 'var(--muted)' }}>
-                  {role.period}
-                </span>
+              <p className="mt-3 text-[15px] leading-relaxed flex-1">{t.line}</p>
+              <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2">
+                {t.href ? (
+                  <a href={t.href} className="btn">
+                    Try it
+                    <Icon name="arrow" size={16} className="self-center" />
+                  </a>
+                ) : (
+                  <span className="font-mono text-xs" style={{ color: 'var(--muted)' }}>
+                    {t.pending}
+                  </span>
+                )}
+                {t.extra?.map((l) => (
+                  <a key={l.href} href={l.href} className="text-sm">
+                    {l.label}
+                  </a>
+                ))}
               </div>
-              <p className="mt-2 text-[15px] leading-relaxed max-w-2xl">
-                {role.impact ?? role.bullets[bullet]}
-              </p>
             </li>
           ))}
         </ul>
         <p className="mt-5 text-sm">
-          <a href="/resume/">The full history</a>
+          <a href="/projects/">Everything I have built</a>
         </p>
       </section>
 
-      <section>
-        <h2 className="text-sm font-medium mb-3">Writing</h2>
-        <p className="text-[15px] max-w-2xl leading-relaxed">
-          Occasional notes on Rust, Go and whatever I am taking apart.{' '}
-          <a href="/blog/">Read the blog</a>, or take <a href="/blog/feed.xml">the feed</a>.
+      {/* 3. Follow along: explainers and the AI-edited Reels live on social. */}
+      <section className="pb-14">
+        <h2 className="text-sm font-medium mb-3">Follow along</h2>
+        <p className="text-[15px] leading-relaxed max-w-xl">
+          I post short explainers on how AI works and how creators can use it in their
+          work. Every Reel is edited by AI, as a daily experiment.
+        </p>
+        <div className="mt-5 grid gap-3 sm:flex sm:flex-wrap">
+          {SOCIAL.map((s) => (
+            <a key={s.href} href={s.href} className="btn justify-center sm:justify-start">
+              <Icon name={s.icon} size={18} className="self-center" />
+              {s.label}
+              <span className="btn-meta">{s.handle}</span>
+            </a>
+          ))}
+        </div>
+      </section>
+
+      {/* 4. About me */}
+      <section className="pt-8 border-t" style={{ borderColor: 'var(--rule)' }}>
+        <h2 className="text-sm font-medium mb-3">About me</h2>
+        <div className="prose text-[15px]">
+          <p>
+            I&rsquo;m Ghanithan. My day job is principal engineer at OpsMx, working on how
+            software gets delivered and secured. I started in embedded systems, writing code
+            for diesel engine controllers, and have worked across most of the stack since.
+            The tools here are what I build in my own time.
+          </p>
+        </div>
+        <p className="mt-3 text-sm flex flex-wrap gap-x-5 gap-y-2">
+          <a href="/about/">More about me</a>
+          <a href="/resume/">Work history</a>
+          <a href="/blog/">Writing</a>
         </p>
       </section>
     </>

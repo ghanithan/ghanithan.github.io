@@ -59,7 +59,7 @@ export default function Nav({ items }: { items: NavItem[] }) {
       <button
         ref={buttonRef}
         type="button"
-        className="ml-auto sm:hidden -mr-2 p-2"
+        className="order-2 sm:hidden -mr-2 p-2"
         aria-expanded={open}
         aria-controls="mobile-nav"
         aria-label={open ? 'Close menu' : 'Open menu'}
