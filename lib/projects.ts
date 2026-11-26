@@ -45,6 +45,13 @@ export const PROJECT_SITES: Project[] = [
     note: 'Carnatic ragas as maths, played in the browser. The 72 melakarta ragas fall out of a counting formula, rhythms come from Pingala’s Fibonacci-style ways of splitting a tala cycle, and melodies come from patterns like Fibonacci mod 14, the digits of π, or a korvai that lands exactly on beat one. Magenta.js’s MusicRNN can then continue the melody on your own machine, with its notes nudged back into the raga. There is also a page for mixing ragas, and one that draws each raga as a shape on a 12-note clock.',
   },
   {
+    name: 'How AI works',
+    href: 'https://www.ghanithan.com/ragamath/how-ai-works',
+    where: '/ragamath/how-ai-works',
+    built: 'JavaScript, Magenta.js',
+    note: 'How AI works, shown with music instead of words. A small music model (MusicRNN, about 3.2 million parameters) runs in your browser and guesses the next note, the same way ChatGPT guesses the next word. Seven short steps cover notes as numbers, guessing, temperature, why it drifts off a raga, and the rules that keep it in one, ending in a playground where you write an opening and the AI continues it. A companion page explains those rules step by step.',
+  },
+  {
     name: 'plnnr',
     href: 'https://www.ghanithan.com/plnnr/',
     where: '/plnnr',

@@ -39,10 +39,14 @@ export const TOOLS: Tool[] = [
   },
   {
     name: 'How AI works',
-    line: 'How AI works, shown with music: a small model guessing the next note, one step at a time.',
+    line: 'AI explained with music: a small model in your browser guesses the next note, the way ChatGPT guesses the next word.',
     icon: 'spark',
-    pending: 'Coming soon',
+    href: '/ragamath/how-ai-works',
     aiInside: true,
+    extra: [
+      { label: 'The rules', href: '/ragamath/ai-harness' },
+      { label: 'Playground', href: '/ragamath/how-ai-works?step=7' },
+    ],
   },
   {
     name: 'Rust Tour',
