@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
-import Script from 'next/script';
 import SignalTrace from '@/components/SignalTrace';
+import ContactForm from '@/components/ContactForm';
 import { ROLES } from '@/lib/career';
 
 /* The arc in four stops: what I do now, the Rust years, the throughput
@@ -146,10 +146,7 @@ export default function About() {
           Rust, Go, embedded work, or something you are stuck on. The form goes to my
           inbox. <a href="mailto:ghanithan@gmail.com">Email</a> works too.
         </p>
-        <Script
-          src="https://form.jotform.com/jsform/242694326339464"
-          strategy="afterInteractive"
-        />
+        <ContactForm />
       </section>
     </>
   );
