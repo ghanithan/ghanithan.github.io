@@ -31,11 +31,11 @@ export const PROJECT_SITES: Project[] = [
     note: 'An interactive Rust course following The Rust Programming Language. 40 test-driven exercises across 5 chapters so far, with a Monaco editor and a real terminal, so what tells you whether it works is the compiler rather than a quiz.',
   },
   {
-    name: 'archMD',
+    name: 'ArchMD',
     href: 'https://www.archmd.dev/',
     where: 'archmd.dev',
     built: 'JavaScript',
-    note: 'An offline-first PWA for system architects. Live preview, Mermaid diagrams, and direct disk access through the File System Access API. Its MCP server pairs it with Claude Code, so the CLI writes the markdown and archMD renders it.',
+    note: 'An offline-first PWA for system architects. Live preview, Mermaid diagrams, and direct disk access through the File System Access API. Its MCP server pairs it with Claude Code, so the CLI writes the markdown and ArchMD renders it.',
   },
   {
     name: 'Raga Math',

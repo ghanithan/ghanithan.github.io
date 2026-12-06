@@ -22,10 +22,10 @@ const BUILDING = [
     note: 'An interactive Rust course that follows The Rust Programming Language: 40 exercises across 5 chapters so far, with around 200 planned. A Monaco editor, a real terminal, and a test suite behind every exercise, so what tells you whether it works is the compiler rather than a quiz.',
   },
   {
-    name: 'archMD',
+    name: 'ArchMD',
     href: 'https://www.archmd.dev/',
     domain: 'archmd.dev',
-    note: 'An offline-first PWA for system architects. Live preview, Mermaid diagrams, and it reads and writes your disk directly through the File System Access API. Its MCP server pairs it with Claude Code, so the CLI writes the markdown and archMD renders it. Growing into a curation tool for architecture documentation.',
+    note: 'An offline-first PWA for system architects. Live preview, Mermaid diagrams, and it reads and writes your disk directly through the File System Access API. Its MCP server pairs it with Claude Code, so the CLI writes the markdown and ArchMD renders it. Growing into a curation tool for architecture documentation.',
   },
 ];
 

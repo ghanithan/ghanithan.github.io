@@ -56,7 +56,7 @@ export const TOOLS: Tool[] = [
     href: 'https://rust-tour.dev/',
   },
   {
-    name: 'archMD',
+    name: 'ArchMD',
     line: 'A Markdown editor for architecture docs, with live diagrams. It pairs with Claude Code over MCP.',
     icon: 'doc',
     logo: '/logos/archmd.svg',

@@ -199,8 +199,8 @@ export const PROJECTS: { name: string; note: string; href?: string }[] = [
     href: 'https://rust-tour.dev/',
   },
   {
-    name: 'archMD',
-    note: 'Offline-first PWA for system architects. Live preview, Mermaid diagrams, direct disk access via the File System Access API, and export to HTML or PDF. Ships an MCP server that pairs it with Claude Code, which writes the markdown archMD renders.',
+    name: 'ArchMD',
+    note: 'Offline-first PWA for system architects. Live preview, Mermaid diagrams, direct disk access via the File System Access API, and export to HTML or PDF. Ships an MCP server that pairs it with Claude Code, which writes the markdown ArchMD renders.',
     href: 'https://www.archmd.dev/',
   },
   {
