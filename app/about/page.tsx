@@ -25,7 +25,7 @@ const BUILDING = [
     name: 'ArchMD',
     href: 'https://www.archmd.dev/',
     domain: 'archmd.dev',
-    note: 'An offline-first PWA for system architects. Live preview, Mermaid diagrams, and it reads and writes your disk directly through the File System Access API. Its MCP server pairs it with Claude Code, so the CLI writes the markdown and ArchMD renders it. Its companion, ArchDB at db.archmd.dev, draws GraphQL schemas as graphs. Growing into a curation tool for architecture documentation.',
+    note: 'An offline-first PWA for system architects. Live preview, Mermaid diagrams, and it reads and writes your disk directly through the File System Access API. Its MCP server pairs it with Claude Code, so the CLI writes the markdown and ArchMD renders it. Its Mermaid diagrams can be edited by clicking on them, also on their own at diagram.archmd.dev, and its companion, ArchDB at db.archmd.dev, draws GraphQL schemas as graphs. Growing into a curation tool for architecture documentation.',
   },
 ];
 

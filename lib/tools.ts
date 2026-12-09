@@ -63,6 +63,14 @@ export const TOOLS: Tool[] = [
     href: 'https://www.archmd.dev/',
   },
   {
+    name: 'ArchMD Diagram',
+    line: 'Edit Mermaid flowcharts, state, class and sequence diagrams by clicking on them, while the Mermaid text stays yours.',
+    icon: 'grid',
+    logo: '/logos/archmd-diagram.svg',
+    href: 'https://diagram.archmd.dev/',
+    extra: [{ label: 'Guide', href: 'https://diagram.archmd.dev/guide/' }],
+  },
+  {
     name: 'ArchDB',
     line: 'See a GraphQL schema as a graph, check who can access each type, and export diagrams. Your schema never leaves the browser.',
     icon: 'grid',

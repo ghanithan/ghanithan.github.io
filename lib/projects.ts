@@ -38,6 +38,13 @@ export const PROJECT_SITES: Project[] = [
     note: 'An offline-first PWA for system architects. Live preview, Mermaid diagrams, and direct disk access through the File System Access API. Its MCP server pairs it with Claude Code, so the CLI writes the markdown and ArchMD renders it.',
   },
   {
+    name: 'ArchMD Diagram',
+    href: 'https://diagram.archmd.dev/',
+    where: 'diagram.archmd.dev',
+    built: 'TypeScript, Mermaid',
+    note: 'A visual editor for Mermaid, split out of ArchMD. Click a box, an arrow or a message to rename it, restyle it, drag a new connection or wrap steps in a loop, in flowcharts, state, class and sequence diagrams. Every edit is a small change to the Mermaid text, which stays the source of truth: the text you get back is the text you wrote, with only that edit in it, and each edit is checked against Mermaid’s own parser. It starts from 27 templates and runs in the browser with nothing uploaded.',
+  },
+  {
     name: 'ArchDB',
     href: 'https://db.archmd.dev/',
     where: 'db.archmd.dev',
