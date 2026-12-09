@@ -38,6 +38,13 @@ export const PROJECT_SITES: Project[] = [
     note: 'An offline-first PWA for system architects. Live preview, Mermaid diagrams, and direct disk access through the File System Access API. Its MCP server pairs it with Claude Code, so the CLI writes the markdown and ArchMD renders it.',
   },
   {
+    name: 'ArchDB',
+    href: 'https://db.archmd.dev/',
+    where: 'db.archmd.dev',
+    built: 'TypeScript, React',
+    note: 'A GraphQL schema viewer, the companion to ArchMD. It draws a schema as a graph you can explore, finds types by meaning with a small model that runs in the browser, and reads Dgraph @auth rules into a grid of who can query, add, update and delete each type. It knows Apollo Federation, keeps the schema byte for byte as written, and exports PNG, SVG or Mermaid for ArchMD. Open a file and press reload after you change it: the graph catches up and keeps your place. Nothing is uploaded.',
+  },
+  {
     name: 'Raga Math',
     href: 'https://www.ghanithan.com/ragamath/',
     where: '/ragamath',

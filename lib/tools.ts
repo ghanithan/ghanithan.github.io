@@ -63,6 +63,15 @@ export const TOOLS: Tool[] = [
     href: 'https://www.archmd.dev/',
   },
   {
+    name: 'ArchDB',
+    line: 'See a GraphQL schema as a graph, check who can access each type, and export diagrams. Your schema never leaves the browser.',
+    icon: 'grid',
+    logo: '/logos/archdb.svg',
+    href: 'https://db.archmd.dev/',
+    aiInside: true,
+    extra: [{ label: 'Guide', href: 'https://db.archmd.dev/guide/' }],
+  },
+  {
     name: 'Lock In',
     line: 'A habit tracker for one fixed four-month stretch. No account, works offline, and your plan never leaves your device.',
     icon: 'grid',

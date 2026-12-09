@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Two type cards joined by a field edge: a schema at a glance. Content stays inside the maskable safe zone. -->
+  <rect width="512" height="512" rx="112" fill="#1b3fe0"/>
+  <path d="M236 196 H300 Q340 196 340 236 V238" fill="none" stroke="#fff" stroke-width="18" stroke-linecap="round"/>
+  <path d="M320 222 L340 244 L360 222" fill="none" stroke="#fff" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="112" y="136" width="120" height="120" rx="20" fill="#fff"/>
+  <rect x="112" y="136" width="120" height="34" rx="17" fill="#c9d3ff"/>
+  <rect x="112" y="153" width="120" height="17" fill="#c9d3ff"/>
+  <rect x="128" y="190" width="72" height="12" rx="6" fill="#1b3fe0" opacity=".55"/>
+  <rect x="128" y="216" width="52" height="12" rx="6" fill="#1b3fe0" opacity=".55"/>
+  <rect x="280" y="256" width="120" height="120" rx="20" fill="#fff"/>
+  <rect x="280" y="256" width="120" height="34" rx="17" fill="#c9d3ff"/>
+  <rect x="280" y="273" width="120" height="17" fill="#c9d3ff"/>
+  <rect x="296" y="310" width="72" height="12" rx="6" fill="#1b3fe0" opacity=".55"/>
+  <rect x="296" y="336" width="52" height="12" rx="6" fill="#1b3fe0" opacity=".55"/>
+</svg>
